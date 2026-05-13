@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irenge Kwigomba Christian - Portfolio Professionnel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container nav-container">
+            <h1 class="logo">IKC<span>.</span></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#accueil" class="active">Accueil</a></li>
+                    <li><a href="#a-propos">À Propos</a></li>
+                    <li><a href="#competences">Compétences</a></li>
+                    <li><a href="#projets">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <section id="accueil" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h2>Bonjour, je suis</h2>
+                <h1 class="hero-title">Irenge Kwigomba Christian</h1>
+                <p class="hero-subtitle">Étudiant en Informatique Appliquée & Développeur</p>
+                <div class="hero-buttons">
+                    <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+                    <a href="https://github.com/ton-github" target="_blank" class="btn btn-secondary"><i class="fab fa-github"></i> Mon GitHub</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                 <img src="assets/images/christian.jpg" alt="Irenge Kwigomba Christian - Portrait Professionnel">
+            </div>
+        </div>
+    </section>
+
+    <section id="a-propos" class="about">
+        <div class="container">
+            <h2 class="section-title">À Propos de moi</h2>
+            <div class="about-content">
+                <p>Actuellement en Licence 1 Informatique Appliquée à la Gestion des Entreprises (LIAGE) à l'ISIG-Goma, je suis passionné par l'architecture logicielle, le développement web et l'administration réseau.</p>
+                <p>Mon objectif est de concevoir des solutions robustes et évolutives, qu'il s'agisse d'applications de bureau, d'infrastructures réseau hautement disponibles ou d'interfaces web dynamiques.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="competences" class="skills">
+        <div class="container">
+            <h2 class="section-title">Mes Compétences</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-plug"></i>
+                    <h3>Électricité Industrielle</h3>
+                    <p>Parcours pratique : conception de schémas de puissance, câblage d'armoires et maintenance préventive d'équipements industriels.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Développement Logiciel</h3>
+                    <p>C#, C++, Python (Automatisation)</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-globe"></i>
+                    <h3>Développement Web</h3>
+                    <p>HTML5, CSS3, JavaScript</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-server"></i>
+                    <h3>Infrastructure & Réseaux</h3>
+                    <p>Cisco, Failover DHCP, Redondance</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code-branch"></i>
+                    <h3>Outils & Environnements</h3>
+                    <p>Git, GitHub, Visual Studio, NetBeans, visual studio code, pycharm</p>
+                </div>
+                <div class="skill-card">
+                <i class="fas fa-paint-brush"></i>
+                <h3>Design</h3>
+                <div class="skill-list">
+                    <p>Figma,Adobe XD,Photoshop,UI/UX Design,Responsive Design</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets" class="projects">
+        <div class="container">
+            <h2 class="section-title">Mes Projets Récents</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Gestionnaire de Tâches</h3>
+                        <p>Application de bureau développée en C# avec le framework Windows Forms. Implémentation d'une interface utilisateur intuitive et de la logique métier pour la gestion des priorités.</p>
+                        <div class="tags">
+                            <span>C#</span>
+                            <span>Windows Forms</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Site Web Institut-Elimu</h3>
+                        <p>Développement et déploiement du site vitrine d'une institution via GitHub Pages. Gestion stricte du versioning et résolution des chemins d'assets.</p>
+                        <div class="tags">
+                            <span>HTML/CSS</span>
+                            <span>Git</span>
+                            <span>GitHub Pages</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Infrastructure Réseau d'Entreprise</h3>
+                        <p>Conception et configuration d'une topologie réseau pour 21 postes incluant la mise en place d'un système de tolérance aux pannes (Failover DHCP).</p>
+                        <div class="tags">
+                            <span>Réseaux</span>
+                            <span>DHCP</span>
+                            <span>Cisco</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Me Contacter</h2>
+            <form id="contact-form" class="contact-form">
+                <input type="text" placeholder="Votre Nom" required>
+                <input type="email" placeholder="Votre Email" required>
+                <textarea placeholder="Votre Message" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Irenge Kwigomba Christian. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+""
